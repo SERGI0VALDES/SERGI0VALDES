@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=First+line+of+text;Second+line+of+text)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=Te+amo+Fatimita)](https://git.io/typing-svg)
 
 <!--
 **SERGI0VALDES/SERGI0VALDES** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
