@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=Desarrallorador+full-Stack+|+full-stack+developer;Desarrollador+Multiplataforma+|+Multiplatform+developer)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&duration=5100&pause=1000&color=00F737&width=435&lines=Desarrallorador+full-Stack+%7C+full-stack+developer;Desarrollador+Multiplataforma+%7C+Multiplatform+developer)](https://git.io/typing-svg)
 
 <!--
 **SERGI0VALDES/SERGI0VALDES** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
